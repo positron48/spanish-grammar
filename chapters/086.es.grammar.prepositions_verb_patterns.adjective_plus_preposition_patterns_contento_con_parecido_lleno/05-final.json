@@ -593,31 +593,31 @@
         "type": "error_spotting",
         "theory_block_id": "b1_theory_adjective_preposition_patterns_overview",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при значении «доволен результатом»?",
+        "prompt": "Пабло говорит о себе «Estoy contento el resultado del partido». Как исправить фразу, чтобы сказать «Я доволен результатом матча»?",
         "choices": [
           {
             "id": "a",
-            "text": "Es parecido a su hermano.",
-            "feedback": "Нет: норма."
+            "text": "Estoy contento en el resultado del partido.",
+            "feedback": "Форма contento подходит Пабло. Перед el resultado del partido нужен предлог con."
           },
           {
             "id": "b",
-            "text": "Estoy contento de el resultado.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Estoy contento con el resultado del partido.",
+            "feedback": "Contento согласуется с говорящим, а con указывает, чем он доволен."
           },
           {
             "id": "c",
-            "text": "Estoy contento con el resultado.",
-            "feedback": "Нет: норма."
+            "text": "Estoy contenta con el resultado del partido.",
+            "feedback": "Предлог выбран верно. Пабло скажет о себе contento."
           },
           {
             "id": "d",
-            "text": "La sala está llena de gente.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Estoy contenta en el resultado del partido.",
+            "feedback": "Пабло скажет contento. Результат, которым он доволен, вводится через con."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Contento требует con, не de.",
+        "explanation": "Пабло говорит о себе, поэтому выбирает форму contento. То, чем он доволен, вводится предлогом con. Получается Estoy contento con el resultado del partido.",
         "tags": []
       },
       {
@@ -886,31 +886,31 @@
         "type": "error_spotting",
         "theory_block_id": "b2_theory_contento_con_emotion_relation",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при значении «в восторге от твоей работы»?",
+        "prompt": "Лусия хочет сказать коллеге «Я в восторге от твоей работы». Как исправить её фразу «Estoy encantada a tu trabajo»?",
         "choices": [
           {
             "id": "a",
-            "text": "Estoy satisfecho con el informe.",
-            "feedback": "Нет: норма."
+            "text": "Estoy encantada en tu trabajo.",
+            "feedback": "En tu trabajo указывает на место работы. Для оценки самой работы нужно con tu trabajo."
           },
           {
             "id": "b",
-            "text": "Estoy encantado en tu trabajo.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Estoy encantada con tu trabajo.",
+            "feedback": "Con tu trabajo означает, что восторг вызвала работа собеседника."
           },
           {
             "id": "c",
-            "text": "Estoy encantado con tu trabajo.",
-            "feedback": "Нет: норма."
+            "text": "Estoy encantada con mi trabajo.",
+            "feedback": "Mi trabajo означает «моя работа». Лусия хвалит работу коллеги."
           },
           {
             "id": "d",
-            "text": "Estoy cansado de esperar.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Estoy encantada en mi trabajo.",
+            "feedback": "En mi trabajo означает «у меня на работе». Лусия оценивает работу коллеги."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Для отношения к результату работы используется encantado con. Encantado de возможно в других конструкциях, особенно перед инфинитивом: encantado de conocerte.",
+        "explanation": "В этой фразе con указывает, что именно вызвало восторг. Лусия обращается к коллеге на «ты», поэтому говорит tu trabajo.",
         "tags": []
       },
       {
@@ -1139,31 +1139,31 @@
         "type": "error_spotting",
         "theory_block_id": "b3_theory_parecido_a_comparison",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при значении «отличается от официального предложения»?",
+        "prompt": "Как исправить «Mi propuesta es distinta la propuesta oficial», чтобы сказать «Моё предложение отличается от официального»?",
         "choices": [
           {
             "id": "a",
-            "text": "Es diferente de la versión anterior.",
-            "feedback": "Нет: норма."
+            "text": "Mi propuesta es distinto de la propuesta oficial.",
+            "feedback": "Перед дополнением подходит de. Слово propuesta требует формы distinta."
           },
           {
             "id": "b",
-            "text": "Es distinto con la propuesta oficial.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Mi propuesta es distinta de la propuesta oficial.",
+            "feedback": "Distinta согласуется с propuesta, а de вводит второе предложение для сравнения."
           },
           {
             "id": "c",
-            "text": "Es distinto de la propuesta oficial.",
-            "feedback": "Нет: норма."
+            "text": "Mi propuesta es distinta con la propuesta oficial.",
+            "feedback": "При сравнении двух предложений здесь используется distinta de."
           },
           {
             "id": "d",
-            "text": "Es parecido a su hermano.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Mi propuesta es distinto con la propuesta oficial.",
+            "feedback": "Исправьте согласование и предлог. Нужна форма distinta de."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Для сравнения используются distinto de и, в некоторых вариантах языка, distinto a; distinto con здесь неверно.",
+        "explanation": "Существительное propuesta женского рода, поэтому нужна форма distinta. В сочетании distinta de предлог de вводит то, с чем сравнивают предложение.",
         "tags": []
       },
       {
@@ -1413,31 +1413,31 @@
         "type": "error_spotting",
         "theory_block_id": "b4_theory_lleno_de_fullness_satiation",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при значении «устал ждать»?",
+        "prompt": "В сообщении «Estoy cansado esperar el autobús» пропущен предлог. Как сказать «Я устал ждать автобус»?",
         "choices": [
           {
             "id": "a",
-            "text": "La caja está vacía de monedas.",
-            "feedback": "Нет: норма."
+            "text": "Estoy cansado a esperar el autobús.",
+            "feedback": "После cansado перед действием нужен предлог de."
           },
           {
             "id": "b",
-            "text": "Estoy cansado en esperar.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Estoy cansado de esperar el autobús.",
+            "feedback": "В сочетании cansado de esperar предлог de связывает прилагательное с действием."
           },
           {
             "id": "c",
-            "text": "Estoy cansado de esperar.",
-            "feedback": "Нет: норма."
+            "text": "Estoy cansado en esperar el autobús.",
+            "feedback": "Время или место ожидания здесь не указано. Для причины усталости подходит de."
           },
           {
             "id": "d",
-            "text": "Estoy harto de mentiras.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Estoy cansado con esperar el autobús.",
+            "feedback": "Действие, от которого устали, выражается через de с инфинитивом."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Cansado de, не en.",
+        "explanation": "Чтобы назвать действие, от которого устали, после cansado ставят de и инфинитив. Esperar el autobús означает «ждать автобус».",
         "tags": []
       },
       {
@@ -1666,31 +1666,31 @@
         "type": "error_spotting",
         "theory_block_id": "b5_theory_adjective_preposition_catalog_b1",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при значении «готов повторить»?",
+        "prompt": "Как исправить фразу «Marta está dispuesto repetir la prueba», если Марта готова повторить испытание?",
         "choices": [
           {
             "id": "a",
-            "text": "Es aficionado al fútbol.",
-            "feedback": "Нет: норма."
+            "text": "Marta está dispuesta de repetir la prueba.",
+            "feedback": "Форма dispuesta подходит. Перед repetir нужен предлог a."
           },
           {
             "id": "b",
-            "text": "Está dispuesto de repetir.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Marta está dispuesta a repetir la prueba.",
+            "feedback": "Dispuesta согласуется с именем Marta, а a вводит действие."
           },
           {
             "id": "c",
-            "text": "Está dispuesto a repetir.",
-            "feedback": "Нет: норма."
+            "text": "Marta está dispuesto a repetir la prueba.",
+            "feedback": "Предлог a выбран верно. Для Марты нужна форма dispuesta."
           },
           {
             "id": "d",
-            "text": "Es capaz de explicarlo.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Marta está dispuesto de repetir la prueba.",
+            "feedback": "Здесь нужны женская форма dispuesta и предлог a перед repetir."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Dispuesto a + infinitivo.",
+        "explanation": "С именем Marta согласуется форма dispuesta. Готовность выполнить действие выражается сочетанием estar dispuesto a с инфинитивом.",
         "tags": []
       },
       {
@@ -1981,31 +1981,31 @@
         "type": "error_spotting",
         "theory_block_id": "b6_theory_adjective_preposition_ru_traps_synthesis",
         "difficulty": 3,
-        "prompt": "Какая строка **ошибочна** в смешанном контексте B1?",
+        "prompt": "В записи «Me interesa el curso, pero estoy cansado en hacer tantas tareas» допущена ошибка. Как сказать, что курс мне интересен, но я устал выполнять столько заданий?",
         "choices": [
           {
             "id": "a",
-            "text": "Enamorado de la idea; depende del presupuesto.",
-            "feedback": "Нет: норма."
+            "text": "Estoy interesado en el curso, pero estoy cansado en hacer tantas tareas.",
+            "feedback": "Interesado en подходит. После cansado перед hacer нужно de."
           },
           {
             "id": "b",
-            "text": "Estoy cansado en hacer las tareas.",
-            "feedback": "Да: здесь неверный предлог или пропуск."
+            "text": "Estoy interesado en el curso, pero estoy cansado de hacer tantas tareas.",
+            "feedback": "Здесь верны оба сочетания, interesado en и cansado de."
           },
           {
             "id": "c",
-            "text": "Estoy interesado en el curso; estoy cansado de las tareas.",
-            "feedback": "Нет: норма."
+            "text": "Estoy interesado con el curso, pero estoy cansado de hacer tantas tareas.",
+            "feedback": "Перед el curso в значении «интересуюсь курсом» нужно en."
           },
           {
             "id": "d",
-            "text": "Contento con el equipo; pienso en las vacaciones.",
-            "feedback": "Нет: другая устойчивая модель."
+            "text": "Estoy interesado con el curso, pero estoy cansado en hacer tantas tareas.",
+            "feedback": "Проверьте оба сочетания. Нужны interesado en и cansado de."
           }
         ],
         "correct_answer": "b",
-        "explanation": "Перед инфинитивом в значении причины усталости требуется cansado de: Estoy cansado de hacer las tareas.",
+        "explanation": "Предмет интереса вводится через interesado en. Действие, от которого человек устал, вводится через cansado de.",
         "tags": []
       },
       {
@@ -2055,31 +2055,31 @@
         "type": "mcq_single",
         "theory_block_id": "b6_theory_adjective_preposition_ru_traps_synthesis",
         "difficulty": 2,
-        "prompt": "Ошибка *está contento el resultado* исправляется так:",
+        "prompt": "Как исправить «El equipo está contento el resultado y dispuesto seguir trabajando», чтобы сказать «Команда довольна результатом и готова продолжать работу»?",
         "choices": [
           {
             "id": "a",
-            "text": "Está contento con el resultado.",
-            "feedback": "Да."
+            "text": "El equipo está contento con el resultado y dispuesto a seguir trabajando.",
+            "feedback": "Сочетания contento con и dispuesto a выбраны верно."
           },
           {
             "id": "b",
-            "text": "Está contento de el resultado.",
-            "feedback": "Нет: типичная ошибка или неверная модель."
+            "text": "El equipo está contento en el resultado y dispuesto a seguir trabajando.",
+            "feedback": "Dispuesto a подходит. После contento здесь нужно con."
           },
           {
             "id": "c",
-            "text": "Está contento.",
-            "feedback": "Нет: типичная ошибка или неверная модель."
+            "text": "El equipo está contento con el resultado y dispuesto de seguir trabajando.",
+            "feedback": "В первой части предлог верный. После dispuesto перед seguir ставят a."
           },
           {
             "id": "d",
-            "text": "Está con contento resultado.",
-            "feedback": "Нет: типичная ошибка или неверная модель."
+            "text": "El equipo está contento en el resultado y dispuesto de seguir trabajando.",
+            "feedback": "Перед el resultado нужно con, а перед seguir — a."
           }
         ],
         "correct_answer": "a",
-        "explanation": "После contento перед дополнением нужен предлог con.",
+        "explanation": "В этой фразе каждое прилагательное требует своего предлога. Contento con el resultado означает «доволен результатом», а dispuesto a seguir trabajando — «готов продолжать работу».",
         "tags": []
       },
       {
@@ -2246,7 +2246,7 @@
   },
   "meta": {
     "version": "2026.01.16",
-    "updated_at": "2026-11-04T09:44:14Z",
+    "updated_at": "2026-12-14T07:54:43Z",
     "source": "llm"
   }
 }

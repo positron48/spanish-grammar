@@ -1158,31 +1158,31 @@
         "type": "error_spotting",
         "theory_block_id": "b3_theory_verbs_with_a_dar_decir_preguntar",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** при dar (CD + CI)?",
+        "prompt": "Как исправить «Doy a el libro Ana», чтобы сказать «Я даю книгу Ане»?",
         "choices": [
           {
             "id": "a",
-            "text": "Doy a el libro a Ana",
-            "feedback": "Да."
+            "text": "Doy el libro a Ana.",
+            "feedback": "El libro отвечает на вопрос «что?», а a Ana — «кому?»."
           },
           {
             "id": "b",
-            "text": "Doy el libro a Ana",
-            "feedback": "Нет: CD + CI."
+            "text": "Doy al libro a Ana.",
+            "feedback": "Перед el libro предлог лишний. Книгу передают Ане."
           },
           {
             "id": "c",
-            "text": "Le doy el libro",
-            "feedback": "Нет: замена CI."
+            "text": "Doy el libro de Ana.",
+            "feedback": "El libro de Ana означает «книга Аны». Получатель в такой фразе не указан."
           },
           {
             "id": "d",
-            "text": "Envío un email a los clientes",
-            "feedback": "Нет: a + получатели."
+            "text": "Doy al libro de Ana.",
+            "feedback": "Перед вещью предлог лишний, а получатель вводится через a Ana."
           }
         ],
         "correct_answer": "a",
-        "explanation": "A только у получателя; вещь — CD без a.",
+        "explanation": "В сочетании dar algo a alguien сначала называют то, что передают, а получателя обозначают предлогом a. В этом примере книга — предмет, Ана — получатель.",
         "tags": []
       },
       {
@@ -1301,31 +1301,31 @@
         "type": "error_spotting",
         "theory_block_id": "b3_theory_verbs_with_a_dar_decir_preguntar",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** для смысла «спросить у учителя»?",
+        "prompt": "Как исправить «Pregunto por el profesor», если я хочу сказать «Я задаю вопрос учителю»?",
         "choices": [
           {
             "id": "a",
-            "text": "Pregunto por el profesor (когда нужен адресат)",
-            "feedback": "Да."
+            "text": "Pregunto al profesor.",
+            "feedback": "Al profesor обозначает того, к кому обращён вопрос."
           },
           {
             "id": "b",
-            "text": "Pregunto al profesor",
-            "feedback": "Нет: a + человек."
+            "text": "Pregunto por el profesor.",
+            "feedback": "Здесь я интересуюсь учителем. По условию я обращаюсь к нему самому."
           },
           {
             "id": "c",
-            "text": "Le pregunto",
-            "feedback": "Нет: CI-замена."
+            "text": "Pregunto sobre el profesor.",
+            "feedback": "Sobre el profesor указывает тему вопроса. В задании учитель должен быть собеседником."
           },
           {
             "id": "d",
-            "text": "Pregunto al profesor sobre el horario",
-            "feedback": "Нет: a + por sobre."
+            "text": "Pregunto a el profesor.",
+            "feedback": "Перед артиклем el предлог a сливается с ним в al."
           }
         ],
         "correct_answer": "a",
-        "explanation": "Por ≠ «кому»; для адресата — preguntar a.",
+        "explanation": "В preguntar a alguien предлог a указывает на собеседника. Перед el profesor он сливается с артиклем в al. Preguntar por el profesor значит спрашивать об учителе или интересоваться, где он.",
         "tags": []
       },
       {
@@ -1697,31 +1697,31 @@
         "type": "error_spotting",
         "theory_block_id": "b5_theory_le_vs_lo_contrast_leismo_se_le_preview",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** для роли «кому»?",
+        "prompt": "Педро получает от меня книгу. Как исправить «Lo doy el libro», чтобы сказать «Я даю ему книгу»?",
         "choices": [
           {
             "id": "a",
-            "text": "Lo doy el libro (кому)",
-            "feedback": "Да."
+            "text": "Le doy el libro.",
+            "feedback": "Le обозначает Педро, а el libro — то, что я ему даю."
           },
           {
             "id": "b",
-            "text": "Le doy el libro",
-            "feedback": "Нет: CI."
+            "text": "Les doy el libro.",
+            "feedback": "Les указывает на нескольких получателей. В задании получатель один."
           },
           {
             "id": "c",
-            "text": "Se lo doy",
-            "feedback": "Нет: превью цепочки."
+            "text": "Le da el libro.",
+            "feedback": "Le верно обозначает одного получателя. Для «я даю» нужна форма doy."
           },
           {
             "id": "d",
-            "text": "Lo veo",
-            "feedback": "Нет: CD."
+            "text": "Les da el libro.",
+            "feedback": "Les относится к нескольким людям, а da означает «он даёт», «она даёт» или «Вы даёте»."
           }
         ],
         "correct_answer": "a",
-        "explanation": "Lo — объект «что»; получатель — le.",
+        "explanation": "Книга уже названа словами el libro. Местоимение заменяет одного получателя, поэтому нужно le. В форме doy действие выполняю я.",
         "tags": []
       },
       {
@@ -2226,7 +2226,7 @@
   },
   "meta": {
     "version": "2026.01.16",
-    "updated_at": "2026-11-04T09:33:47Z",
+    "updated_at": "2026-12-14T07:54:43Z",
     "source": "llm"
   }
 }

@@ -677,31 +677,31 @@
         "type": "error_spotting",
         "theory_block_id": "b1_theory_prep_synthesis_choice_map",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** как калька «думать о»?",
+        "prompt": "Как исправить «Pienso con el viaje cada día», чтобы сказать «Я каждый день думаю о поездке»?",
         "choices": [
           {
             "id": "a",
-            "text": "Pienso con el viaje cada día.",
-            "feedback": "Да: для «думать о» нужна связка pensar en."
+            "text": "Pienso en el viaje cada día.",
+            "feedback": "Pienso en el viaje передаёт «я думаю о поездке»."
           },
           {
             "id": "b",
-            "text": "Pienso en el viaje cada día.",
-            "feedback": "Нет: норма."
+            "text": "Piensas en el viaje cada día.",
+            "feedback": "Piensas означает «ты думаешь». Для первого лица нужна форма pienso."
           },
           {
             "id": "c",
-            "text": "Hablamos de la película.",
-            "feedback": "Нет: hablar de — другая модель."
+            "text": "Pienso al viaje cada día.",
+            "feedback": "После pienso тему мысли вводят с помощью en."
           },
           {
             "id": "d",
-            "text": "Estoy contento con el plan.",
-            "feedback": "Нет: прилагательное + con."
+            "text": "Piensas al viaje cada día.",
+            "feedback": "Для первого лица нужно pienso, а перед el viaje — en."
           }
         ],
         "correct_answer": "a",
-        "explanation": "Pensar en — устойчивая связка для темы мысли. Pensar sobre тоже возможно в значении «размышлять над», поэтому ошибочным вариантом здесь служит pensar con.",
+        "explanation": "В этой фразе pensar en указывает, что занимает мысли. Форма pienso относится к говорящему, а cada día означает «каждый день».",
         "tags": []
       },
       {
@@ -974,31 +974,31 @@
         "type": "error_spotting",
         "theory_block_id": "b2_theory_directions_a_hacia_por",
         "difficulty": 3,
-        "prompt": "Какое предложение **ошибочно** для направления «иду в музей»?",
+        "prompt": "Как исправить «Mañana voy en el museo en pie», чтобы сказать «Завтра я пойду в музей пешком»?",
         "choices": [
           {
             "id": "a",
-            "text": "Voy al museo mañana.",
-            "feedback": "Нет: норма."
+            "text": "Mañana voy en el museo a pie.",
+            "feedback": "A pie передаёт способ передвижения. Для пункта назначения нужно al museo."
           },
           {
             "id": "b",
-            "text": "Camino hacia el museo, pero aún no entré.",
-            "feedback": "Нет: hacia без обязательного прибытия."
+            "text": "Mañana voy al museo en pie.",
+            "feedback": "Al museo указывает цель пути. En pie означает «на ногах», а пешком идут a pie."
           },
           {
             "id": "c",
-            "text": "Voy en el museo mañana.",
-            "feedback": "Да: en — «где», не «куда»."
+            "text": "Mañana voy al museo a pie.",
+            "feedback": "Al museo указывает, куда я иду, а a pie — как я туда доберусь."
           },
           {
             "id": "d",
-            "text": "Pasamos por el museo de camino.",
-            "feedback": "Нет: por — «через» по маршруту."
+            "text": "Mañana voy por el museo a pie.",
+            "feedback": "Por el museo описывает перемещение по музею. В задании музей служит пунктом назначения."
           }
         ],
         "correct_answer": "c",
-        "explanation": "Направление к пункту — a; нахождение — en.",
+        "explanation": "Пункт назначения после ir вводится через a. Перед el museo получается al museo. Выражение a pie означает «пешком».",
         "tags": []
       },
       {
@@ -1542,31 +1542,31 @@
         "type": "error_spotting",
         "theory_block_id": "b4_theory_goals_para",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** для цели учёбы?",
+        "prompt": "Как исправить «Estudio español para trabaja en Madrid», если я учу испанский, чтобы работать в Мадриде?",
         "choices": [
           {
             "id": "a",
-            "text": "Estudio por aprobar el examen.",
-            "feedback": "Да: цель — para, не por."
+            "text": "Estudio español para trabajar en Madrid.",
+            "feedback": "Para trabajar указывает цель, а en Madrid — место работы."
           },
           {
             "id": "b",
-            "text": "Estudio para aprobar el examen.",
-            "feedback": "Нет: норма."
+            "text": "Estudio español para trabajar a Madrid.",
+            "feedback": "Место, где человек работает, передаётся через en Madrid."
           },
           {
             "id": "c",
-            "text": "¿Para qué estudias? — Para trabajar.",
-            "feedback": "Нет: норма."
+            "text": "Estudio español para trabaja en Madrid.",
+            "feedback": "Для значения «чтобы работать» после para нужна форма trabajar."
           },
           {
             "id": "d",
-            "text": "Apunto esto para no olvidar.",
-            "feedback": "Нет: para + inf. цель."
+            "text": "Estudio español para trabaja a Madrid.",
+            "feedback": "Цель выражается через para trabajar, а место — через en Madrid."
           }
         ],
         "correct_answer": "a",
-        "explanation": "Para + inf. при цели; por — причина/обстоятельство.",
+        "explanation": "Если одно и то же лицо учится и собирается работать, цель можно выразить через para с инфинитивом. Место работы обозначается сочетанием en Madrid.",
         "tags": []
       },
       {
@@ -2102,31 +2102,31 @@
         "type": "error_spotting",
         "theory_block_id": "b6_theory_ru_speaker_traps_prep_synthesis",
         "difficulty": 3,
-        "prompt": "Какая фраза **ошибочна** как синтезная ловушка?",
+        "prompt": "Исправьте «Pienso a tu plan cada día. ¿Qué piensas tú con él?» Сначала я говорю, что думаю о твоём плане каждый день, затем спрашиваю твоё мнение о нём.",
         "choices": [
           {
             "id": "a",
-            "text": "Pienso en el viaje, no en el precio.",
-            "feedback": "Нет: pensar en."
+            "text": "Pienso de tu plan cada día. ¿Qué piensas tú de él?",
+            "feedback": "Вопрос о мнении верен. Для темы мыслей в первой фразе нужно en."
           },
           {
             "id": "b",
-            "text": "Mi hermana piensa distinto de mí.",
-            "feedback": "Нет: pensar de — мнение."
+            "text": "Pienso en tu plan cada día. ¿Qué piensas tú en él?",
+            "feedback": "Первая фраза верна. Когда спрашивают мнение о плане, говорят ¿Qué piensas de él?"
           },
           {
             "id": "c",
-            "text": "Pienso de el viaje cada día.",
-            "feedback": "Да: тема мысли — en, не de."
+            "text": "Pienso en tu plan cada día. ¿Qué piensas tú de él?",
+            "feedback": "En вводит тему мыслей, а de вводит предмет оценки."
           },
           {
             "id": "d",
-            "text": "Desde el lunes trabajo en casa.",
-            "feedback": "Нет: desde + en."
+            "text": "Pienso de tu plan cada día. ¿Qué piensas tú en él?",
+            "feedback": "В первой фразе нужно en перед темой мысли, а во второй — de перед предметом оценки."
           }
         ],
         "correct_answer": "c",
-        "explanation": "Pensar en / pensar de не взаимозаменяемы.",
+        "explanation": "Pienso en tu plan называет тему мыслей. Вопрос ¿Qué piensas tú de él? просит оценить план. Местоимение él относится к существительному plan.",
         "tags": []
       },
       {
@@ -2417,7 +2417,7 @@
   },
   "meta": {
     "version": "2026.01.16",
-    "updated_at": "2026-09-05T10:43:27Z",
+    "updated_at": "2026-12-14T07:54:43Z",
     "source": "llm"
   }
 }
